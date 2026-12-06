@@ -47,7 +47,7 @@ void start_server(SERVER_TYPE &server) {
         response << "HTTP/1.1 200 OK\r\nContent-Length: " << number.length() << "\r\n\r\n" << number;
     };
 
-    // peocess default GET request; anonymous function will be called if no other matches
+    // process default GET request; anonymous function will be called if no other matches
     // response files in folder web/
     // default: index.html
     server.default_resource["^/?(.*)$"]["GET"] = [](ostream& response, Request& request) {

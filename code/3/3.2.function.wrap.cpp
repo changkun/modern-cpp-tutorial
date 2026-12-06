@@ -31,7 +31,7 @@ int main() {
     functional(f);  // call by function pointer
     f(1);           // call by lambda expression
 
-    // std::function wraps a function that take int paremeter and returns int value
+    // std::function wraps a function that take int parameter and returns int value
     std::function<int(int)> func = foo2;
 
     int important = 10;
