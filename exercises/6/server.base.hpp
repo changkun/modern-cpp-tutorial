@@ -138,7 +138,7 @@ namespace Web {
 
             std::smatch sub_match;
 
-            // read method, path and http version from the frist line
+            // read method, path and http version from the first line
             std::string line;
             getline(stream, line);
             line.pop_back();
