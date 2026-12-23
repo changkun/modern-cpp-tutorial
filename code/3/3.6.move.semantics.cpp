@@ -21,7 +21,7 @@ int main() {
     // "str: Hello world."
     std::cout << "str: " << str << std::endl;
     
-    // use push_back(const T&&), no copy
+    // use push_back(T&&), no copy
     // the string will be moved to vector, and therefore std::move can reduce copy cost
     v.push_back(std::move(str));
     // str is empty now
