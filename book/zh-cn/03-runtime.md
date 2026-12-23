@@ -430,7 +430,7 @@ int main() {
     // 将输出 "str: Hello world."
     std::cout << "str: " << str << std::endl;
 
-    // 将使用 push_back(const T&&), 不会出现拷贝行为
+    // 将使用 push_back(T&&), 不会出现拷贝行为
     // 而整个字符串会被移动到 vector 中，所以有时候 std::move 会用来减少拷贝出现的开销
     // 这步操作后, str 中的值会变为空
     v.push_back(std::move(str));
